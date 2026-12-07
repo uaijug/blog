@@ -1,0 +1,36 @@
+name: Proposta de artigo
+description: Sugira um tema para o blog da comunidade UaiJUG.
+title: "[Artigo]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado por contribuir! Use este formulário caso queira discutir o tema antes de escrever.
+        Para enviar um artigo pronto, abra um Pull Request.
+  - type: input
+    id: titulo
+    attributes:
+      label: Título sugerido
+      placeholder: Introdução aos records em Java
+    validations:
+      required: true
+  - type: input
+    id: categoria
+    attributes:
+      label: Categoria
+      placeholder: Java
+    validations:
+      required: true
+  - type: textarea
+    id: resumo
+    attributes:
+      label: Resumo da proposta
+      description: O que o leitor aprenderá?
+    validations:
+      required: true
+  - type: textarea
+    id: referencias
+    attributes:
+      label: Referências e exemplos
+    validations:
+      required: false
